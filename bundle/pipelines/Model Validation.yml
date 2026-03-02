@@ -1,5 +1,5 @@
 version: pipelines/v0.1
-name: Model Validation
+label: Model Validation
 timeout: 0
 script: |-
   meltano install - tap-dbt-artifacts target-postgres dbt
